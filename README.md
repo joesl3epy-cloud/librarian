@@ -6,7 +6,14 @@ Librarian is an [Agent Skill](https://agentskills.io/specification) for adults e
 
 ## Use it
 
-Clone or download this repository into a folder named `librarian`, then add that folder through your client's Agent Skills setup. The entry point is [SKILL.md](SKILL.md). You can also follow the Markdown guide directly, with or without Obsidian.
+Download and extract the release ZIP into the shared user skills directory so the entry point is `~/.agents/skills/librarian/SKILL.md`. With default discovery paths, Codex and DeepSeek Harness can load the same folder. For a shared workspace, use `.agents/skills/librarian/` at its root. DeepSeek Harness can also use its own `.dsh/skills/librarian/` directory. Use one copy per scope to avoid a stale copy taking precedence.
+
+| Client | How to use |
+| --- | --- |
+| Codex | Choose `$librarian` in a prompt, or ask a matching reading question and let Codex select the skill. |
+| DeepSeek Harness | Use `/librarian` in a client with skill commands, or ask the agent to load the `librarian` skill by name. |
+
+See the [Codex skills guide](https://learn.chatgpt.com/docs/build-skills) and [DeepSeek Harness skill discovery](https://deepseek-harness.github.io/deepseek-harness/reference/subsystems/skills). You can also follow [SKILL.md](SKILL.md) directly as a Markdown guide.
 
 > I want to understand how prices change when supply or demand changes. I have Mankiw's 10th-edition microeconomics volume, know no economics, and have two hours a week. What should I read first?
 
@@ -14,6 +21,7 @@ A good first plan uses the existing book. Start with Chapter 4 of the microecono
 
 ## Method
 
+- Begin with [a topic map](references/topic-mapping.md) when exploring a field, thinker, or book. Show which larger subject gives useful context and which questions lead deeper.
 - Use the [reading levels](references/reading-levels.md) to select the book's function, then verify audience and coverage against a contents page, preface, or sample.
 - Follow the [edition guide](references/editions.md) when choosing between translations, volumes, or selections. A book's usefulness depends in part on whether the specific edition contains what the reader needs.
 - Use [reading time](references/reading-time.md) to budget the assigned sections and leave room for books already in progress.

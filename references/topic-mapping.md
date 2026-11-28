@@ -1,0 +1,14 @@
+# Map a topic before selecting books
+
+Use a compact map when the reader asks to understand a subject, person, school, or text. Skip it for a narrowly scoped edition or availability check unless it would resolve ambiguity.
+
+1. **Identify the thing.** A term can refer to a field, person, school, title, practice, or research question. Use the likely reading goal and state your assumption. If two meanings would produce substantially different books, give a brief fork or ask one focused question.
+2. **Locate it.** Give a useful path from a broad field to a more specific tradition or subject and then to the focal topic. Usually two or three broader levels are enough. For contested or interdisciplinary topics, name the primary route for this question and one or two adjacent routes. Present these as reading orientations, with a source when classification requires verification.
+3. **Show what lies below it.** Give two to four narrower themes or questions. For an individual or a text, these are topics to explore. For a field, they may be subfields or typical research questions. Keep adjacent disciplines separate from narrower themes.
+4. **Choose where to start.** Explain whether the reader can start directly with a focused L1 introduction or would benefit from selected chapters of a broader overview. Suggest the smallest useful context. If the reader wants books, continue to the normal first-book workflow. Keep topical classification independent of L1–L4, which describes what a reading does.
+
+## Examples
+
+**“I want to understand Laozi.”** Assuming the interest is his thought, a useful route is **philosophy → Chinese philosophy → early Daoist thought → Laozi and the Laozi (Daodejing)**. Narrower questions can include the Dao, nonaction, and the implications of nonaction for government. If the reader means the historical person, note the uncertainty about authorship and switch to intellectual history. Religious Daoism is a related route for a different emphasis. A short early Chinese philosophy introduction may give enough context before a focused commentary or the primary text. [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/laozi/)
+
+**“I want to understand sexual psychology.”** A useful route is **psychology → psychology of human sexuality**. It overlaps with the interdisciplinary study of human sexuality. Narrower questions include sexual development, desire and response, and attraction and intimate relationships. A reader who wants an overview can start with a contemporary introductory text on the psychology of human sexuality. A reader who means a specific book titled *Sexual Psychology* can supply its author or edition and follow the work-specific path. [Colorado State University course outline](https://online.colostate.edu/courses/PSY/PSY328.dot)
