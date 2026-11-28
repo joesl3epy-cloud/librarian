@@ -21,12 +21,12 @@ A good first plan uses the existing book. Start with Chapter 4 of the microecono
 
 ## Method
 
-- Begin with [a topic map](references/topic-mapping.md) when exploring a field, thinker, or book. Show which larger subject gives useful context and which questions lead deeper.
-- Use the [reading levels](references/reading-levels.md) to select the book's function, then verify audience and coverage against a contents page, preface, or sample.
-- Follow the [edition guide](references/editions.md) when choosing between translations, volumes, or selections. A book's usefulness depends in part on whether the specific edition contains what the reader needs.
-- Use [reading time](references/reading-time.md) to budget the assigned sections and leave room for books already in progress.
-- Keep an optional [book note](assets/book-note.md) or [edition check](assets/edition-check.md).
+1. [Confirm the reading scope](references/topic-mapping.md). For example, buying a book on sexual psychology may be the first attempt to learn about human sexuality as a whole. A request about human sexuality may instead mean a specific interest in desire and attraction. Ask one focused question when the choice would change the first book.
+2. [Recommend books by L1–L4 reading function](references/reading-levels.md) within that scope. Start with a serious L1 introduction by default and use the [reading time guide](references/reading-time.md) to budget the assigned sections.
+3. [Verify the edition](references/editions.md) after the reader chooses a work. Check that the volume, translation, or selection covers what they intend to read.
+
+Optional templates: [book note](assets/book-note.md) and [edition check](assets/edition-check.md).
 
 ### 中文简介
 
-Librarian 帮已经具备一般大学阅读能力、但没有该领域先修背景的读者，找到第一本能建立领域脉络的严肃入门书。它会说明选这本的依据、先读哪些章节、读完要能解释什么，以及时间怎样估算。支持 Agent Skills 的客户端可加载 `SKILL.md`，也可以直接按这些 Markdown 文档使用。
+Librarian 帮已经具备一般大学阅读能力、但没有该领域先修背景的读者，找到第一本能建立领域脉络的严肃入门书。它先校准你想了解的范围，再按 L1–L4 推荐读物和首读章节，最后核对选中的书该读哪个版本。支持 Agent Skills 的客户端可加载 `SKILL.md`，也可以直接按这些 Markdown 文档使用。
