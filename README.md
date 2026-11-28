@@ -21,9 +21,9 @@ A good first plan uses the existing book. Start with Chapter 4 of the microecono
 
 ## Method
 
-1. [Confirm the reading scope](references/topic-mapping.md). For example, buying a book on sexual psychology may be the first attempt to learn about human sexuality as a whole. A request about human sexuality may instead mean a specific interest in desire and attraction. Ask one focused question when the choice would change the first book.
-2. [Recommend books by L1–L4 reading function](references/reading-levels.md) within that scope. Start with a serious L1 introduction by default and use the [reading time guide](references/reading-time.md) to budget the assigned sections.
-3. [Verify the edition](references/editions.md) after the reader chooses a work. Check that the volume, translation, or selection covers what they intend to read.
+1. [Confirm the reading scope](references/topic-mapping.md). For example, buying a book on sexual psychology may be the first attempt to learn about human sexuality as a whole. A request about human sexuality may instead mean a specific interest in desire and attraction. Ask one focused question when the choice would change the first book, then wait for the answer.
+2. [Recommend books by L1–L4 reading function](references/reading-levels.md) within that scope. Start with a serious L1 introduction by default and use the [reading time guide](references/reading-time.md) to budget the assigned sections. When asked which book fits best, compare credible alternatives with the same coverage goal.
+3. [Verify the edition](references/editions.md) after the reader chooses a work. Check that the volume, translation, or selection covers what they intend to read. Report content currency separately from the translation or reprint date.
 
 Optional templates: [book note](assets/book-note.md) and [edition check](assets/edition-check.md).
 

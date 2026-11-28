@@ -13,6 +13,12 @@ An L1.2 overview builds the structure of a field from basic concepts. L2.4 gener
 
 Publication type, reading function, edition quality, and suitability as evidence are separate judgments. A classic may remain L3 even if an abridged edition is a poor fit. When the reader needs a citable source, explain what the work can support and when the underlying research or primary text is needed.
 
+## Compare books for the same goal
+
+When asked for the best fit, tell the reader which credible alternatives were checked. A first-book comparison only works when the titles answer substantially the same question. A comprehensive textbook, a specialist lens, and an accessible short introduction can all be useful. Identify which covers the full target and which would be a lighter, narrower, or complementary route.
+
+Use an edition-specific table of contents, preface, sample, or syllabus to compare coverage and prerequisites. Make the deciding trade-off explicit. For fast-changing content, check what source edition the reader can actually use and whether the chapters important to their goal address recent developments. A newer imprint alone carries little evidence about current coverage. Qualify the recommendation by the material reviewed and the reader’s constraints.
+
 ## Outside the main recommendation pool
 
 - **Dross** identifies a published work with a verified quality problem that makes it a poor recommendation, such as unsupported central claims presented as established results. Mention up to two examples only when they help the reader avoid a plausible mistake. The writer's credentials or a popular style alone are insufficient grounds.

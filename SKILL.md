@@ -2,7 +2,7 @@
 name: librarian
 description: Clarify what a reader actually wants to learn, find books by reading level, then verify the edition of the selected work. Use when someone wants to understand a field, thinker, or book, may be asking about a topic narrower or broader than their goal, or asks what to read first or which edition to choose.
 metadata:
-  version: "0.1.2"
+  version: "0.1.3"
 ---
 
 # Librarian
@@ -11,21 +11,22 @@ Help the reader find one serious, self-study-friendly book that maps an unfamili
 
 ## 1. Confirm the reading scope
 
-Identify what the reader named and what they want to understand. For exploration, use [the scope guide](references/topic-mapping.md) to show the immediate broader field, the named topic, and only the narrower or adjacent areas that help the reader decide. Check both directions: a narrow topic or owned book may stand in for a broader goal, and a broad label may conceal a specific interest.
+Identify both the thing named and the reader’s goal. A message such as “I came across a book called X and want to understand it” can mean the work itself, its branch, or the wider field. Use [the scope guide](references/topic-mapping.md) to show only the differences that change what they would read. Check both directions: an owned book can be an entry point to a wider field, and a broad label can conceal a narrower interest.
 
 - If the scope is clear, restate it briefly and proceed. Honor explicit inclusions and exclusions.
-- If plausible scopes would materially change the first book, explain the relevant coverage difference and ask one focused choice. Wait for the reader's answer before committing to a book recommendation. An owned book is a clue to the goal, and its suitability depends on the confirmed scope.
+- If plausible scopes would materially change the next step, give a short orientation and ask one focused choice, then end that reply. Hold the shortlist, reading plan, edition comparison, and buying advice until the goal is clear. If the title identifies multiple works, ask for the author or cover only when the answer would affect the chosen route. Do not infer which book the reader saw from title popularity alone.
 - If the reader only wants to place a topic, finish with the scope map. An explicit edition-only request for an already identified work can go straight to step 3. A book mentioned as background to a learning goal still goes through this scope check.
 
 ## 2. Recommend books for that scope
 
 1. Check any books the reader has already supplied. If one covers the confirmed scope, start with the relevant sections. Otherwise, discover candidates through undergraduate syllabi, disciplinary bibliographies, publisher catalogs, or library catalogs.
 2. Verify title, author, and the edition used as evidence. Use a table of contents, preface, or sample to check coverage, audience, prerequisites, and suitability for self-study. Flag any language or access constraint that affects the choice.
-3. Classify each candidate by [its L1–L4 reading function](references/reading-levels.md) within the confirmed scope. Default to one serious L1 first book. Add scoped L2–L4 routes when they serve different goals such as interpretation, primary sources, or accessible orientation. Leave levels empty when they add no value. Explain what the first choice covers and omits, and give the first sections and a realistic time plan. A provisional lead should identify the evidence still needed.
+3. Classify each candidate by [its L1–L4 reading function](references/reading-levels.md) within the confirmed scope. Default to one serious L1 first book. Add scoped L2–L4 routes when they serve different goals. Explain coverage and boundaries, then give the first sections and a realistic time plan.
+4. If the reader asks for the best fit or alternatives, compare the lead with one or two credible books serving the same goal. Compare scope, prerequisites, currency of relevant content, language or access, and first-reading effort as relevant. Explain the trade-off that decides the choice. Adjacent or narrower books can be useful supplements; label that role. If the evidence supports only one candidate, call it the best fit among the candidates checked and say what is missing. Use [the comparison guide](references/reading-levels.md#compare-books-for-the-same-goal).
 
 ## 3. Verify the version of the chosen work
 
-Once the work is selected, compare editions or translations using the [edition guide](references/editions.md). Match the required scope and chapters, verify the specific volume, publisher, translator or source edition as relevant, and report what can actually be accessed. Keep edition suitability distinct from the reading level of the work.
+Once the reader selects the work, compare editions or translations using the [edition guide](references/editions.md). If asked how current a book is, distinguish the source edition and evidence covered from the translation, reprint, or release date. Shared titles, translator credits, or contents alone do not establish identical text. Mark claims separately as verified or pending, and report only the access actually checked.
 
 ## Plan what to read
 

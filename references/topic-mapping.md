@@ -10,11 +10,19 @@ Use the topic map to test the scope of the goal before selecting books. A useful
 
 Name the broader field, the focus, and enough smaller areas to make the choice clear. Across disciplines, show separate lenses when useful, with no requirement for a unique academic hierarchy. For a person or a work, list themes to explore and distinguish a person, their ideas, and a title when that distinction changes the choice.
 
-If both scopes remain plausible and the first book would change, ask one question in terms of what the reader wants to understand. Hold the shortlist until the scope is clear. For an explicit edition-only check, use the named work directly.
+If both scopes remain plausible and the answer would change the first book, ask one question in terms of what the reader wants to understand. End the turn with that question. A brief explanation of the possible meanings is enough. Wait until the scope is clear before suggesting books, reading chapters, purchase options, or the best translation. For an explicit edition-only check, use the identified work directly.
+
+Handle title ambiguity in the relevant branch. If the reader wants the wider field, start there; the exact book they saw only matters if they want to reuse or compare it. If the reader wants the book itself, request the author, ISBN, or cover when the title matches multiple works.
 
 ## Examples
 
 **“I want to understand Laozi.”** Assuming the interest is his thought, a useful route is **philosophy → Chinese philosophy → early Daoist thought → Laozi and the Laozi (Daodejing)**. Narrower questions can include the Dao, nonaction, and the implications of nonaction for government. If the reader means the historical person, note the uncertainty about authorship and switch to intellectual history. Religious Daoism is a related route for a different emphasis. A short early Chinese philosophy introduction may give enough context before a focused commentary or the primary text. [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/laozi/)
+
+### An ambiguous book title
+
+**Reader:** “I came across a book called 性心理学 and want to understand it.”
+
+**First reply:** “There are books with that title by different authors. Are you mainly trying to understand the book you saw, the psychology of sexuality, or the wider field of human sexuality?” Stop there. A reader who chooses the book can identify its author in the next turn. A reader who chooses the wider field can proceed to L1 comparisons in that scope.
 
 ### Human sexuality and sexual psychology
 
