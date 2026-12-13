@@ -2,6 +2,8 @@
 
 **The right book for the right reader, for the right reason.**
 
+**Jolyon · v1.0.0 · AI-assisted development** · [Portfolio](https://github.com/joesl3epy-cloud)
+
 Librarian is an [Agent Skill](https://agentskills.io/specification) for choosing a first book in an unfamiliar field of the humanities or social sciences. It maps the field, compares books for the same reading goal, verifies editions and translations, and helps plan a first reading.
 
 ## Install
@@ -40,6 +42,10 @@ Librarian checks book identity, contents, academic quality, fit for your goal, a
 The scope includes art history, art theory, and psychology as a field of study. Interdisciplinary questions are handled according to the reading goal. Studio practice and clinical training are outside the scope. Catalogue and file access depend on the host. Without external access, Librarian uses the available material and states what remains unverified. The skill does not find or distribute e-books.
 
 Read more about [scope](references/topic-mapping.md), [classification and difficulty](references/reading-levels.md), [evidence and recommendation status](references/evidence-and-decisions.md), [editions](references/editions.md), [reading time](references/reading-time.md), and [output and language](references/output-and-language.md). See [CHANGELOG.md](CHANGELOG.md) for release changes.
+
+## Project contribution
+
+Jolyon defined the reading problem, product scope, recommendation principles, and acceptance criteria, working with AI assistants on design, implementation, and review. This is an AI-assisted product practice, not a claim of independently handwritten code or measured commercial impact.
 
 ## 中文简介
 
